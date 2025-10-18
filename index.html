@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Menu</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        nav a {
+            margin-right: 15px;
+            color: black;
+            background-color: pink;
+        }
+        
+        .menu-items {
+            display: inline-block;
+            width: 45%;}
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href='#menu'>Menu</a>
+        <a href="#order-form">Order</a>
+    </nav>
+
+    <header>
+        <h1>Welcome to Fifi's Restaurant!</h1>
+        <hr>
+        <figure>
+            <img
+                src="cat cafe.jpg"
+                alt="cat cafe"
+                width="200">
+        </figure>
+    </header>
+
+    <main>
+        <section class="menu-items">
+            <h2>Menu</h2>
+            <hr>
+            <section id="kitty-pasta">
+                <article>
+                    <h3>Kitty Pasta</h3>
+                </article>
+                <article>
+                    <img 
+                        src="kitty pasta.jpg"
+                        alt="cat pasta"
+                        width="200">
+                </article>
+                <article>
+                    <p>Delicious creamy Hello Kitty-inspired pasta. <em>$12.99</em></p>
+                </article>
+            </section>
+
+            <section id="tabby-soup">
+                <article>
+                    <h3>Tabby Soup</h3>
+                </article>
+                <article>
+                    <img 
+                        src="tabby soup.jpg"
+                        alt="tabby soup"
+                        width="200">
+                </article>
+                <p>Delicious savory tabby soup created based on the owner Fifi herself. <br><em>$10.99</em></p>
+            </section>
+        </section>
+        <section>
+            <article>
+            <h2>Place Your Order</h2>
+            </article>
+            <hr>
+            <form>
+                <h3>Kitty Pasta</h3>
+                <label>Quantity: <input type='number' min='1' max='5'></label>
+                <label>Add-Ons:
+                    <input type='checkbox'>Extra Cheese
+                    <input type="checkbox">Extra Sauce
+                    <input type="checkbox">Garlic Bread
+                </label>
+                <label>
+                    <textarea rows="7" cols="30" placeholder="Additional instructions..."></textarea>
+                </label>
+            </form>
+
+            <form>
+                <h3>Tabby Soup</h3>
+                <label>Quantity: <input type='number' min='1' max='5'></label>
+                <label>Add-Ons:
+                    <input type='checkbox'>Extra Cheese
+                    <input type="checkbox">Extra Sauce
+                    <input type="checkbox">Garlic Bread
+                </label>
+                <label>
+                    <textarea rows="7" cols="30" placeholder="Additional instructions..."></textarea>
+                </label>
+                <article>
+                    <input type="submit" value="Go To Checkout">
+                </article>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Fifi's Restaurant, Made with love by Mahoi</p>
+    </footer>
+</body>
+</html>
